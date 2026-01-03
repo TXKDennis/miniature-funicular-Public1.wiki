@@ -1,0 +1,7 @@
+Since my primary application development project is to track things, I will discuss how I determine what it needs to do and approximate priorities.
+I will start with a list of current functions and what I currently use to perform them.
+
+I can see that one of the first things I need to do is learn how to format text in a Wiki.
+
+1. documents like this.  OneNote, WordPress.
+1. Email
