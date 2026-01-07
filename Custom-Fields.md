@@ -1,0 +1,1 @@
+There will be a facility for creating custom fields.  They will be grouped by template and applied to an asset class,
